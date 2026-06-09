@@ -1,0 +1,148 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    font-family:Arial, sans-serif;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#111827;
+}
+
+/* Open Button */
+
+#openModal{
+    padding:15px 30px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+/* Modal Background */
+
+.modal-container{
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.6);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* Modal Box */
+
+.modal-box{
+    background:white;
+
+    width:90%;
+    max-width:400px;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    position:relative;
+
+    animation:popup 0.4s ease;
+}
+
+/* Animation */
+
+@keyframes popup{
+
+    from{
+        transform:scale(0.7);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* Close Button */
+
+.close-btn{
+    position:absolute;
+
+    top:15px;
+    right:20px;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    color:#555;
+}
+
+/* Text */
+
+.modal-box h2{
+    margin-bottom:15px;
+
+    color:#111827;
+}
+
+.modal-box p{
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+}
+
+/* Modal Button */
+
+.modal-btn{
+    padding:12px 24px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+/* Show Modal */
+
+.modal-container.show{
+    display:flex;
+}
